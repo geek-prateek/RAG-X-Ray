@@ -2,36 +2,80 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>RAG X-Ray — Interactive RAG Visualizer & Document AI</title>
+  <title>RAG X-Ray — Interactive RAG Visualizer &amp; Document AI</title>
   <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
 
   <!-- Favicon & App Icons -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#6654e8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="RAG X-Ray">
 
   <!-- Primary SEO Metadata -->
-  <meta name="description" content="RAG X-Ray lets you explore real RAG vector embeddings, chunking, cosine similarity, ranking, and citations through an interactive step-by-step visual journey.">
-  <meta name="keywords" content="RAG, Retrieval Augmented Generation, Vector Search, Embeddings, ChromaDB, Cosine Similarity, LLM, Ollama, AI Visualizer, Document Search">
-  <meta name="author" content="RAG X-Ray">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="http://localhost:4200/">
+  <meta name="title" content="RAG X-Ray — Interactive RAG Visualizer &amp; Document AI">
+  <meta name="description" content="Demystify Retrieval-Augmented Generation (RAG). Visually inspect chunking, vector embeddings, cosine similarity, ranking, and citations with interactive Top-K experimentation and MCP server support.">
+  <meta name="keywords" content="RAG visualizer, Retrieval Augmented Generation, vector search visualizer, interactive RAG, ChromaDB, embeddings 384D, cosine similarity calculator, LLM document search, Ollama RAG, MCP server, AI developer tools, FastEmbed ONNX">
+  <meta name="author" content="Prateek Kumar (geek-prateek)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://rag-xray.vercel.app/">
 
-  <!-- Open Graph / Facebook / LinkedIn -->
+  <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="http://localhost:4200/">
-  <meta property="og:title" content="RAG X-Ray — Interactive RAG Visualizer & Document AI">
-  <meta property="og:description" content="Explore real RAG vector embeddings, chunking, cosine similarity, and sources through a step-by-step visual journey.">
-  <meta property="og:image" content="/favicon.svg">
+  <meta property="og:site_name" content="RAG X-Ray">
+  <meta property="og:url" content="https://rag-xray.vercel.app/">
+  <meta property="og:title" content="RAG X-Ray — Interactive RAG Visualizer &amp; Document AI">
+  <meta property="og:description" content="Demystify Retrieval-Augmented Generation (RAG). Visually inspect chunking, 384D vector embeddings, cosine similarity, candidate ranking, and grounded citations live.">
+  <meta property="og:image" content="https://rag-xray.vercel.app/og-image.png">
+  <meta property="og:image:secure_url" content="https://rag-xray.vercel.app/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RAG X-Ray — Interactive RAG Visualizer &amp; Document AI">
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:url" content="http://localhost:4200/">
-  <meta name="twitter:title" content="RAG X-Ray — Interactive RAG Visualizer & Document AI">
-  <meta name="twitter:description" content="Explore real RAG vector embeddings, chunking, cosine similarity, and sources through a step-by-step visual journey.">
-  <meta name="twitter:image" content="/favicon.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://rag-xray.vercel.app/">
+  <meta name="twitter:title" content="RAG X-Ray — Interactive RAG Visualizer &amp; Document AI">
+  <meta name="twitter:description" content="Demystify Retrieval-Augmented Generation (RAG). Visually inspect chunking, 384D vector embeddings, cosine similarity, candidate ranking, and grounded citations live.">
+  <meta name="twitter:image" content="https://rag-xray.vercel.app/og-image.png">
+  <meta name="twitter:creator" content="@geek_prateek">
+
+  <!-- JSON-LD Structured Data for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "RAG X-Ray",
+    "url": "https://rag-xray.vercel.app/",
+    "description": "An interactive, open-source educational tool designed to demystify how Retrieval-Augmented Generation (RAG) works under the hood with real-time vector embeddings and pipeline inspection.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "All modern web browsers",
+    "image": "https://rag-xray.vercel.app/og-image.png",
+    "author": {
+      "@type": "Person",
+      "name": "Prateek Kumar",
+      "url": "https://github.com/geek-prateek"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Document Ingestion Pipeline (PDF, TXT, Markdown extraction, cleaning, chunking)",
+      "Real 384D Dense Vector Embeddings (FastEmbed ONNX)",
+      "Vector Similarity & Cosine Score Calculator",
+      "Interactive Top-K What-If Experimentation Slider",
+      "Collapsible JSON Data Journey Inspector",
+      "Live Model Context Protocol (MCP) Server for Cursor and Claude Desktop"
+    ]
+  }
+  </script>
 </head>
 <body>
   <app-root></app-root>
